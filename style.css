@@ -1,0 +1,82 @@
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Form Styling */
+form {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.2);
+}
+
+/* Inputs and labels */
+.form-label {
+  color: #000;
+  font-weight: 600;
+}
+
+.custom-input,
+.custom-dropdown {
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  transition: all 0.3s ease;
+  color: #000;
+}
+
+.custom-input:focus,
+.custom-dropdown:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 10px rgba(106, 17, 203, 0.3);
+}
+
+/* Buttons */
+#submitBtn, #editBtn {
+  border-radius: 25px;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+#editBtn {
+  background: linear-gradient(90deg, #007bff, #00b4ff);
+  color: white;
+}
+
+#submitBtn {
+  background: linear-gradient(90deg, #28a745, #66bb6a);
+  color: white;
+}
+
+/* Toast */
+#toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+}
+
+.toast-success, .toast-error {
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #fff;
+  margin-bottom: 10px;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  animation: slideIn 0.5s ease forwards;
+}
+
+.toast-success {
+  background: linear-gradient(90deg, #28a745, #66bb6a);
+}
+
+.toast-error {
+  background: linear-gradient(90deg, #ff6b6b, #e03e3e);
+}
+
+@keyframes slideIn {
+  from {opacity: 0; transform: translateX(100px);}
+  to {opacity: 1; transform: translateX(0);}
+}
